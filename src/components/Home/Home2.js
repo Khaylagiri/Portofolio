@@ -18,32 +18,28 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I have a strong passion for programming, especially in building practical and user-friendly applications.
+              I am a fresh Informatics graduate from Institut Teknologi Nasional (ITENAS) Bandung with 
+              a strong interest in Software Development, Artificial Intelligence, and UI/UX Design.
               <br />
               <br />
-              I am proficient in
+              I have experience in developing web and mobile applications, working with technologies such as 
               <i>
-                <b className="purple"> Python, HTML, PHP, Laravel, Java and Flutter. </b>
+                <b className="purple"> HTML, CSS, JavaScript, TypeScript, PHP, Python, Kotlin, Dart, Laravel, Flutter, Node.js, SQLite and MySQL. </b>
               </i>
               <br />
               <br />
-              My interests include developing both&nbsp;
+              I enjoy turning ideas into practical digital solutions, from building full-stack web applications and mobile apps to exploring&nbsp;
               <i>
-                <b className="purple">web and mobile applications</b>
+                <b className="purple">Computer Vision and AI projects</b>
               </i>
-              , and I'm also passionate about&nbsp;
+              , I also have an interest in creating intuitive and user-friendly interfaces through&nbsp;
               <i>
-                <b className="purple">UI/UX design</b>
+                <b className="purple">UI/UX design and prototyping.</b>
               </i>
-              &nbsp; to enhance user experience.
               <br />
               <br />
-              Whenever possible, I love to create solutions using modern tools and frameworks like&nbsp;
-              <b className="purple">Laravel</b> and
-              <i>
-                <b className="purple"> Flutter</b>
-              </i>
-              , turning ideas into real applications.
+              I am always excited to learn new technologies, solve problems, collaborate with others, and create digital products that are&nbsp;
+              <b className="purple">functional, efficient, and easy to use.</b>
             </p>
           </Col>
           <Col md={4} className="myAvtar">
